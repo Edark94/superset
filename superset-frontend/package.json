@@ -408,7 +408,7 @@
     },
     "fast-uri": "^3.1.7",
     "fast-xml-parser": "^5.8.0",
-    "http-proxy-middleware": "^2.0.10",
+    "http-proxy-middleware": "^2.0.12",
     "jest-circus": "^30.4.0",
     "jest-environment-node": "^30.4.0",
     "jest-mock": "^30.4.0",
